@@ -1,6 +1,7 @@
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
+import { getStorage } from "firebase/storage";
 
 // la configuracion se lee desde las variables de entorno
 const firebaseConfig = {
@@ -19,3 +20,6 @@ export const db = getFirestore(app);
 
 // autenticación de usuarios: correo y contraseña
 export const auth = getAuth(app);
+
+// almacenamiento de archivos (foto de perfil)
+export const storage = getStorage(app);
