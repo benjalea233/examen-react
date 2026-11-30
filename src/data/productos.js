@@ -1,10 +1,10 @@
 // importacion de imagenes
-import teclado from "../assets/img/teclado.jpg"
-import mouse from "../assets/img/mouse.jpg"
-import audifonos from "../assets/img/audifonos.jpg"
-import monitor from "../assets/img/monitor.jpg"
-import mando from "../assets/img/mando.jpg"
-import webcam from "../assets/img/webcam.jpg"
+import audifonos from "../assets/img/audifonos.webp"
+import mando from "../assets/img/mando.webp"
+import monitor from "../assets/img/monitor.webp"
+import mouse from "../assets/img/mouse.webp"
+import teclado from "../assets/img/teclado.webp"
+import webcam from "../assets/img/webcam.webp"
 
 
 
